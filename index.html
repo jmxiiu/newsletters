@@ -5,39 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Newsletters</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 24px auto 140px; padding: 0 20px; line-height: 1.65; color: #e8e4df; background: #000000; -webkit-font-smoothing: antialiased; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 24px auto 140px; padding: 0 20px; line-height: 1.65; color: #e8e4df; background: #000; -webkit-font-smoothing: antialiased; }
     .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
-    .day-heading { font-size: 1.25rem; font-weight: 700; color: #f5f0e8; margin: 28px 0 14px; display: flex; align-items: baseline; gap: 10px; }
+    .day-heading { font-size: 1.25rem; font-weight: 700; color: #f5f0e8; margin: 28px 0 14px; }
     .top-bar .day-heading { margin: 0; }
-    .day-sub { font-size: 0.9rem; font-weight: 400; color: #a39e96; }
     .batch { background: #0a0a0a; border: 1px solid #1f1f1f; border-radius: 10px; padding: 20px 24px; margin-bottom: 18px; }
     .timestamp { font-size: 0.8rem; font-weight: 600; color: #d4a574; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
     .empty { color: #a39e96; font-style: italic; background: #0a0a0a; border: 1px dashed #2a2a2a; border-radius: 10px; padding: 16px 20px; }
-    h3 { margin-top: 16px; margin-bottom: 8px; color: #f5f0e8; border-bottom: 1px solid #2a2a2a; padding-bottom: 4px; font-size: 1.05rem; }
+    h3 { margin: 16px 0 8px; color: #f5f0e8; border-bottom: 1px solid #2a2a2a; padding-bottom: 4px; font-size: 1.05rem; }
     ul { padding-left: 20px; margin-top: 6px; }
     li { margin-bottom: 8px; }
     a { color: #d4a574; text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .live-top-btn { background: #0a0a0a; color: #e8c9a8; border: 1px solid #d4a574; border-radius: 999px; min-width: 40px; height: 40px; padding: 0 14px; font-size: 1rem; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background 0.15s, transform 0.15s; }
-    .live-top-btn:hover:not(:disabled) { background: #1a1a1a; transform: translateY(-1px); }
-    .live-top-btn:active:not(:disabled) { transform: translateY(0); }
-    .live-top-btn:disabled { opacity: 0.7; cursor: wait; }
+    .btn { background: #0a0a0a; border-radius: 999px; height: 40px; padding: 0 14px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background 0.15s, transform 0.15s; }
+    .btn:hover:not(:disabled) { background: #1a1a1a; transform: translateY(-1px); }
+    .btn:active:not(:disabled) { transform: translateY(0); }
+    .btn:disabled { opacity: 0.7; cursor: wait; }
+    .live-top-btn { color: #e8c9a8; border: 1px solid #d4a574; font-size: 1rem; min-width: 40px; }
     .fab-group { position: fixed; bottom: 24px; right: 24px; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; z-index: 100; }
-    .fab-btn { background: #0a0a0a; color: #f5f0e8; border: 1px solid #333333; border-radius: 999px; min-width: 44px; height: 44px; padding: 0 12px; font-size: 1.1rem; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.6); transition: background 0.15s, transform 0.15s; }
-    .fab-btn:hover:not(:disabled) { background: #1a1a1a; transform: translateY(-1px); }
-    .fab-btn:active:not(:disabled) { transform: translateY(0); }
-    .fab-btn:disabled { opacity: 0.7; cursor: wait; }
+    .fab-btn { color: #f5f0e8; border: 1px solid #333; min-width: 44px; height: 44px; padding: 0 12px; font-size: 1.1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.6); }
   </style>
 </head>
 <body>
   <div class="top-bar">
     <div class="day-heading">Wednesday, Dec 9</div>
-    <button id="liveCheckBtn" class="live-top-btn" onclick="runLiveCheck()" title="Live Check" aria-label="Live Check">⚡</button>
+    <button id="liveCheckBtn" class="btn live-top-btn" onclick="runLiveCheck()" title="Live Check" aria-label="Live Check">⚡</button>
   </div>
-  
-      <div class="batch">
-        <div class="timestamp">5:38 PM • 66 newsletters</div>
-        <h3>WSJ</h3>
+  <div class="batch"><div class="timestamp">5:38 PM • 66 newsletters</div><h3>WSJ</h3>
 <ul>
     <li><b>The Federal Reserve Raises Interest Rates and Signals Prolonged Inflation Fight</b>: The Fed unanimously raised the benchmark rate by a quarter point to 4%–4.25%, the second increase in three months. Officials projected additional increases in 2027 despite private pressure from President Trump to cut rates. Markets initially fell on the hawkish news before recovering. (Mentioned in: WSJ What's News, Markets P.M., Wealth Adviser Briefing, Markets A.M., WSJ Politics) <a href="https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b">Read More</a></li>
     <li><b>Nvidia CEO Jensen Huang’s Pay Cut to $1 as Company Discloses Internal Failures</b>: Nvidia filed its delayed quarterly report, revealing $65 billion in net income and "material weaknesses" in internal reporting controls. CEO Jensen Huang forfeited $189 million in equity and had his salary cut to $1, while other executives received $15 million retention bonuses. The filing also detailed ongoing government investigations. (Mentioned in: WSJ What's News, News Alert, WSJ+, 10-Point, CIO Journal, CMO Today, CFO Journal, Barron’s) <a href="https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899">Read More</a></li>
@@ -109,15 +103,10 @@
     <li><b>The Trouble With ‘Giving Up’ Drinking</b>: Columnist Owen Matthews reflects on hitting a "bump in the road" after seven months of sobriety, exploring the difficulty of remaining teetotal during the holidays. <a href="https://spectator.com/article/the-trouble-with-giving-up-drinking/">Read More</a></li>
     <li><b>Why ‘Whiteness’ is Being Blamed for the Subway Killing of Jie Cai Liang</b>: Brendan O'Neill critiques the sociological framework applied to a recent tragedy in New York, arguing that racial grievances are being inappropriately mapped onto criminal violence. <a href="https://spectator.com/article/why-whiteness-is-being-blamed-for-the-killing-of-jie-cai-liang/">Read More</a></li>
     <li><b>Accidental Landlords and the Reality of Property Management</b>: Inigo Wallace shares the frustrations of managing property in an increasingly regulated and expensive market. <a href="https://spectator.com/article/confessions-of-an-accidental-landlord/">Read More</a></li>
-</ul>
-      </div>
-    
+</ul></div>
 
   <div id="yesterday" class="day-heading">Tuesday, Dec 8</div>
-  
-      <div class="batch">
-        <div class="timestamp">12:00 PM • 65 newsletters</div>
-        <h3>WSJ</h3>
+  <div class="batch"><div class="timestamp">12:00 PM • 65 newsletters</div><h3>WSJ</h3>
 <ul>
     <li><b>U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips</b>: Federal prosecutors charged Shuwei “Sam” Shao with financing the purchase of servers containing advanced Nvidia AI chips for Singapore-based Megaspeed to illegally divert them to China. This is the first chip-smuggling prosecution since Nvidia CEO Jensen Huang’s affair with Alice Huang became public. (WSJ, Spectator, Barrons) <a href="https://www.wsj.com/articles/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=itp_wsj">Read More</a></li>
     <li><b>Tesla and SpaceX Call Off Trillion-Dollar Merger Negotiations</b>: The massive deal between Elon Musk’s two companies collapsed at the 11th hour due to valuation hurdles, sending Tesla shares tumbling. Analysts suggest the merger was intended to help SpaceX finance its massive AI and launch spending, which is forecast to hit $300 billion next year. (WSJ, Barrons, Spectator) <a href="https://www.wsj.com/articles/spacex-tesla-merger-talks-valuation-9f34f42c">Read More</a></li>
@@ -191,29 +180,23 @@
     <li><b>Hassan Nowak Killer’s Mother Faces Deportation</b>: Kiran Kaur, mother of the convicted killer, was detained by immigration officers immediately after her early release from prison. (Spectator) <a href="https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o">Read More</a></li>
     <li><b>Gadi Eisenkot on Brink of Ousting Netanyahu</b>: Israel’s opposition leader has gambling on a new coalition agreement with ultra-Orthodox parties to exempt religious students from the draft. (Spectator) <a href="https://spectator.com/article/how-much-is-gadi-eisenkot-willing-to-sacrifice-to-dethrone-netanyahu/">Read More</a></li>
     <li><b>Scientists Test Bees as Rain Predictors</b>: A new research project is investigating whether bee behavior changes in response to atmospheric shifts faster than traditional radar systems. (Spectator) <a href="https://www.spectator.co.uk/article/can-bees-predict-the-rain/">Read More</a></li>
-</ul>
-      </div>
-    
+</ul></div>
 
   <div class="fab-group">
-    <button class="fab-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Top" aria-label="Top">↑</button>
-    <button class="fab-btn" onclick="document.getElementById('yesterday').scrollIntoView({behavior: 'smooth'})" title="Yesterday" aria-label="Yesterday">↓</button>
-    <button class="fab-btn" onclick="window.location.reload()" title="Refresh" aria-label="Refresh">↻</button>
+    <button class="btn fab-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Top" aria-label="Top">↑</button>
+    <button class="btn fab-btn" onclick="document.getElementById('yesterday').scrollIntoView({behavior: 'smooth'})" title="Yesterday" aria-label="Yesterday">↓</button>
+    <button class="btn fab-btn" onclick="window.location.reload()" title="Refresh" aria-label="Refresh">↻</button>
   </div>
 
   <script>
     const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwYN69YpEKrcOMmFiyKZh0N5VANAD2-rijcWLG1IuYC3owE19goz1faihbUVGFaaJIsWA/exec";
-
     async function runLiveCheck() {
       const btn = document.getElementById("liveCheckBtn");
       btn.disabled = true;
       btn.textContent = "⏳";
-
       try {
         await fetch(WEBHOOK_URL, { mode: "no-cors" });
-        setTimeout(() => {
-          window.location.reload();
-        }, 45000);
+        setTimeout(() => window.location.reload(), 45000);
       } catch (err) {
         btn.textContent = "⚠️";
         btn.disabled = false;
