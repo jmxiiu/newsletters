@@ -5,33 +5,252 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Newsletters</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 24px auto 140px; padding: 0 20px; line-height: 1.65; color: #e8e4df; background: #000; -webkit-font-smoothing: antialiased; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 24px auto 140px; padding: 0 20px; line-height: 1.65; color: #e8e4df; background: #000000; -webkit-font-smoothing: antialiased; }
     .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
-    .day-heading { font-size: 1.25rem; font-weight: 700; color: #f5f0e8; margin: 28px 0 14px; }
+    .day-heading { font-size: 1.25rem; font-weight: 700; color: #f5f0e8; margin: 28px 0 14px; display: flex; align-items: baseline; gap: 10px; }
     .top-bar .day-heading { margin: 0; }
+    .day-sub { font-size: 0.9rem; font-weight: 400; color: #a39e96; }
     .batch { background: #0a0a0a; border: 1px solid #1f1f1f; border-radius: 10px; padding: 20px 24px; margin-bottom: 18px; }
     .timestamp { font-size: 0.8rem; font-weight: 600; color: #d4a574; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
     .empty { color: #a39e96; font-style: italic; background: #0a0a0a; border: 1px dashed #2a2a2a; border-radius: 10px; padding: 16px 20px; }
-    h3 { margin: 16px 0 8px; color: #f5f0e8; border-bottom: 1px solid #2a2a2a; padding-bottom: 4px; font-size: 1.05rem; }
+    h3 { margin-top: 16px; margin-bottom: 8px; color: #f5f0e8; border-bottom: 1px solid #2a2a2a; padding-bottom: 4px; font-size: 1.05rem; }
     ul { padding-left: 20px; margin-top: 6px; }
     li { margin-bottom: 8px; }
     a { color: #d4a574; text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .btn { background: #0a0a0a; border-radius: 999px; height: 40px; padding: 0 14px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background 0.15s, transform 0.15s; }
-    .btn:hover:not(:disabled) { background: #1a1a1a; transform: translateY(-1px); }
-    .btn:active:not(:disabled) { transform: translateY(0); }
-    .btn:disabled { opacity: 0.7; cursor: wait; }
-    .live-top-btn { color: #e8c9a8; border: 1px solid #d4a574; font-size: 1rem; min-width: 40px; }
+    .live-top-btn { background: #0a0a0a; color: #e8c9a8; border: 1px solid #d4a574; border-radius: 999px; min-width: 40px; height: 40px; padding: 0 14px; font-size: 1rem; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background 0.15s, transform 0.15s; }
+    .live-top-btn:hover:not(:disabled) { background: #1a1a1a; transform: translateY(-1px); }
+    .live-top-btn:active:not(:disabled) { transform: translateY(0); }
+    .live-top-btn:disabled { opacity: 0.7; cursor: wait; }
     .fab-group { position: fixed; bottom: 24px; right: 24px; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; z-index: 100; }
-    .fab-btn { color: #f5f0e8; border: 1px solid #333; min-width: 44px; height: 44px; padding: 0 12px; font-size: 1.1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.6); }
+    .fab-btn { background: #0a0a0a; color: #f5f0e8; border: 1px solid #333333; border-radius: 999px; min-width: 44px; height: 44px; padding: 0 12px; font-size: 1.1rem; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.6); transition: background 0.15s, transform 0.15s; }
+    .fab-btn:hover:not(:disabled) { background: #1a1a1a; transform: translateY(-1px); }
+    .fab-btn:active:not(:disabled) { transform: translateY(0); }
+    .fab-btn:disabled { opacity: 0.7; cursor: wait; }
   </style>
 </head>
 <body>
   <div class="top-bar">
-    <div class="day-heading">Wednesday, Dec 9</div>
-    <button id="liveCheckBtn" class="btn live-top-btn" onclick="runLiveCheck()" title="Live Check" aria-label="Live Check">⚡</button>
+    <div class="day-heading">Thursday, Dec 10</div>
+    <button id="liveCheckBtn" class="live-top-btn" onclick="runLiveCheck()" title="Live Check" aria-label="Live Check">⚡</button>
   </div>
-  <div class="batch"><div class="timestamp">5:38 PM • 66 newsletters</div><h3>WSJ</h3>
+  
+      <div class="batch">
+        <div class="timestamp">6:50 AM • 15 newsletters</div>
+        <h3>WSJ</h3>
+<ul>
+<li><a href="https://www.barrons.com/articles/november-cpi-inflation-gas-prices-fed-564a0097"><b>[Markets] Inflation Was 3.7% in November</b></a></li>
+<li><a href="https://www.barrons.com/articles/nvidia-stock-trading-today-10q-24a40de6"><b>[Markets] Nvidia stock relief rally is already fading</b></a></li>
+<li><a href="https://www.barrons.com/articles/chewy-earnings-stock-price-f3e5b6ff"><b>[Markets] Chewy earnings show divide between pet owners</b></a></li>
+<li><a href="https://www.barrons.com/articles/ciena-earnings-stock-price-ai-76b25eac"><b>[Markets] Ciena earnings support the AI trade</b></a></li>
+<li><a href="https://www.barrons.com/articles/holiday-shopping-consumer-debt-retail-stocks-d616eac1"><b>[Markets] Holiday shoppers have more spending power this year</b></a></li>
+<li><a href="https://www.barrons.com/articles/chipotle-stock-earnings-brisket-traffic-ed3e7127"><b>[Markets] Chipotle stock making a comeback on brisk traffic</b></a></li>
+<li><a href="https://www.barrons.com/articles/marriott-vacations-stock-timeshare-growth-14581c37"><b>[Markets] Marriott Vacations stock has doubled this year</b></a></li>
+<li><a href="https://www.barrons.com/articles/navan-earnings-stock-price-ai-5b7de635"><b>[Markets] Navan margins rose because of AI</b></a></li>
+<li><a href="https://www.barrons.com/articles/vail-resorts-earnings-stock-price-7ca9ef58"><b>[Markets] Vail Resorts’ ski pass sales slumped</b></a></li>
+<li><a href="https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai"><b>[AI] McKinsey: AI shift could create $12 trillion in value</b></a></li>
+<li><a href="https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6"><b>[AI] UnitedHealth Bets on AI to Reshape Litigation</b></a></li>
+<li><a href="https://www.wsj.com/cfo-journal/oracles-ceo-on-its-big-ai-bet-the-industry-in-a-bit-of-an-arms-race-e34d9b4c"><b>[AI] Oracle’s CEO: AI industry is in an arms race</b></a></li>
+<li><a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"><b>[AI] AI industry in race to the bottom on price</b></a></li>
+<li><a href="https://www.wsj.com/finance/commodities-futures/a-white-christmas-is-the-last-thing-europe-needs-29c2496d"><b>[Markets] European gas inventories at lowest levels in years</b></a></li>
+<li><a href="https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3"><b>[Markets] Shadow fleet tankers converting to legitimate oil cargo</b></a></li>
+<li><a href="https://www.wsj.com/politics/policy/house-moves-to-prevent-shutdown-as-senate-struggles-with-megabill-a8f63455"><b>[Politics] House passed short-term bill to prevent government shutdown</b></a></li>
+<li><a href="https://www.wsj.com/economy/central-banking/interest-rates-trump-federal-reserve-062cecb1"><b>[Politics] Natalie Harp relays White House rate-cut desires to Fed</b></a></li>
+<li><a href="https://www.wsj.com/politics/policy/maxine-waters-fights-to-keep-her-role-as-a-top-wall-street-watchdog-bf10bd75"><b>[Politics] Maxine Waters fights to lead House Financial Services Committee</b></a></li>
+<li><a href="https://www.wsj.com/politics/policy/gop-sen-bill-cassidy-has-no-regrets-for-trying-to-remove-trump-17c3e0dd"><b>[Politics] Bill Cassidy has no regrets for trying to remove Trump</b></a></li>
+<li><a href="https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html"><b>[Politics] Jensen Huang to testify in closed House Intelligence hearing</b></a></li>
+<li><a href="https://www.wsj.com/us-news/attorney-general-blasts-mamdani-over-response-to-fatal-subway-attack-f8a35e89"><b>[Politics] Todd Blanche blasts Mamdani over NYC subway crime</b></a></li>
+<li><a href="https://www.wsj.com/politics/national-security/five-takeaways-from-marco-rubios-marathon-end-of-year-briefing-1f98a766"><b>[Politics] Marco Rubio defends Trump foreign policy in marathon briefing</b></a></li>
+<li><a href="https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168"><b>[Markets] Elon Musk $1 trillion pay target requires SpaceX merger</b></a></li>
+<li><a href="https://www.wsj.com/business/airlines/jetblue-financial-debt-841f4d47"><b>[Markets] JetBlue hit by financial turbulence and bankruptcy talk</b></a></li>
+<li><a href="https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45"><b>[Markets] PepsiCo halting food and beverage supply chain merger</b></a></li>
+<li><a href="https://www.cnbc.com/2026/12/09/ai-hacking-encryption-cybersecurity-stocks.html"><b>[Markets] Investors betting on multiyear cybersecurity spending boom</b></a></li>
+<li><a href="https://www.dowjones.com/business-intelligence/blog/exclusive-nigerias-dangote-eyes-egypt-for-new-refinery/"><b>[Markets] Nigeria’s Dangote Eyes Egypt for New Refinery</b></a></li>
+<li><a href="https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1"><b>[Tech] Meta faces U.K. antitrust probe over AI agents</b></a> (Also from Risk Journal)</li>
+<li><a href="https://riskjournal.dowjones.com/article/south-korea-eases-regulations-on-data-center-build-out-cf9f03f7"><b>[Tech] South Korea ease regulations for $12B AI investments</b></a></li>
+<li><a href="https://www.wsj.com/cmo-today/how-top-leaders-keep-corporate-strategy-from-becoming-just-a-t-shirt-6c6fbccc"><b>[Tech] Perplexity skips data-center debate in brand campaign</b></a></li>
+<li><a href="https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e"><b>[Tech] Microsoft running one million internal AI agents</b></a></li>
+<li><a href="https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it"><b>[Tech] YouTube introduced a new font for video titles</b></a></li>
+<li><a href="https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html"><b>[Tech] Eastman Kodak plans to revive microfilm storage</b></a></li>
+<li><a href="https://www.reuters.com/legal/litigation/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-2026-12-09/"><b>[Cyber] Hacking group disrupted dozens of water utilities</b></a></li>
+<li><a href="https://www.wsj.com/tech/cybersecurity/nestle-data-breached-in-cyberattack-1734324d"><b>[Cyber] Nestlé identifies employee and consumer data breach</b></a></li>
+<li><a href="https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/"><b>[Cyber] Hackers exploited critical Microsoft IIS web server flaw</b></a></li>
+<li><a href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"><b>[Cyber] AI-driven attacks hit 17 state unemployment systems</b></a></li>
+<li><a href="https://riskjournal.dowjones.com/article/china-sees-critical-minerals-as-weapon-against-chip-controls-dcf4f665"><b>[Politics] China sees critical minerals as weapon against chip controls</b></a></li>
+<li><a href="https://riskjournal.dowjones.com/article/u-k-lawmakers-summon-jcb-over-alleged-russia-trade-9f6a0a5f"><b>[Politics] U.K. lawmakers summon JCB over alleged Russia trade</b></a></li>
+<li><a href="https://www.barrons.com/articles/sec-china-stock-frauds-61515043"><b>[Politics] SEC charges brokerages over fraudulent Chinese IPOs</b></a></li>
+<li><a href="https://riskjournal.dowjones.com/article/eu-flags-iraq-and-kuwait-as-high-risk-for-money-laundering-7e7d8976"><b>[Politics] European Commission adds Iraq and Kuwait to high-risk list</b></a></li>
+<li><a href="https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299"><b>[Politics] FBI Director Kash Patel makes unannounced Moscow trip</b></a></li>
+<li><a href="https://www.wsj.com/world/china/chinas-censors-tackle-billionaire-romance-and-other-vulgar-microdrama-tropes-4c460036"><b>[Politics] China censors tackle 'vulgar' microdrama soap operas</b></a></li>
+<li><a href="https://www.wsj.com/business/usda-starts-new-probe-into-two-brazilian-meatpackers-0cd0e568"><b>[Politics] USDA launching antitrust probe into Brazilian meatpackers</b></a></li>
+<li><a href="https://riskjournal.dowjones.com/article/transparency-and-traceability-key-for-companies-affected-by-u-s-chip-controls-f61bcf91"><b>[Markets] Transparency key for companies under U.S. chip controls</b></a></li>
+<li><a href="https://www.barrons.com/advisor/articles/brokerage-regulator-finra-oversight-bce3fb61"><b>[Markets] Brokerage regulators to monitor AI deployment and bias</b></a></li>
+<li><a href="https://riskjournal.dowjones.com/article/eu-banking-authority-eyes-simpler-rules-on-notifications-87b35129"><b>[Markets] European Banking Authority eyes simpler notification rules</b></a></li>
+<li><a href="https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/"><b>[Markets] Dove Men returns to Super Bowl after decade</b></a></li>
+<li><a href="https://adage.com/creativity/work/aa-uber-holiday-night-shift/"><b>[Markets] Uber ad promotes rides with female drivers</b></a></li>
+<li><a href="https://www.bevnet.com/news/2026/spindrift-leaps-into-energy-with-lift-as-target-exclusive/"><b>[Markets] Spindrift enters energy drink market with Target exclusive</b></a></li>
+<li><a href="https://www.mediapost.com/publications/article/419966/stagwell-bulks-up-on-experiential-with-envy-create.html"><b>[Markets] Stagwell acquired experiential agency Envy Create</b></a></li>
+<li><a href="https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2"><b>[Tech] Wave-Powered Buoys aim to move data centers offshore</b></a></li>
+<li><a href="https://www.wsj.com/world/americas/record-breaking-el-nino-unleashes-floods-drought-and-wildfires-across-the-americas-6f6a500b"><b>[Climate] Record El Niño wreaking havoc across the Americas</b></a></li>
+<li><a href="https://www.wsj.com/us-news/climate-environment/can-logging-save-the-sierra-nevada-a-new-sawmill-aims-to-reduce-wildfires-4e569c94"><b>[Climate] New sawmill aims to reduce Sierra Nevada wildfires</b></a></li>
+<li><a href="https://www.wsj.com/real-estate/luxury-homes/lake-austin-hydrilla-1a5d847a"><b>[Climate] Invasive weed choking Lake Austin waterfronts</b></a></li>
+<li><a href="https://www.wsj.com/podcasts/tech-news-briefing/a-school-shooter-used-chatgpt-to-plan-violence-heres-what-openai-saw/BA923DDA-A0F4-4529-ADE9-572AF197809F"><b>[Other] School shooter used ChatGPT to plan violence</b></a></li>
+</ul>
+
+<h3>New Scientist</h3>
+<ul>
+<li><a href="https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/"><b>[Science] Dangerous covid variants evolve in persistent infections</b></a></li>
+<li><a href="https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/"><b>[Science] Artificial hibernation may reboot brain to prevent epilepsy</b></a></li>
+<li><a href="https://www.newscientist.com/article/2603075-ancient-hominins-may-have-been-feasting-on-elephants-2-6-million-years-ago/"><b>[Science] Ancient hominins butchered 10-tonne elephant 2.6 million years ago</b></a></li>
+<li><a href="https://www.newscientist.com/article/2603572-maggots-may-be-a-vital-part-of-winemaking/"><b>[Science] Fruit fly larvae boost yeast populations for winemaking</b></a></li>
+<li><a href="https://www.newscientist.com/article/2603392-dark-matter-could-be-heating-up-stars-at-the-centre-of-our-galaxy/"><b>[Science] Dark matter may heat stars near galactic center</b></a></li>
+<li><a href="https://www.newscientist.com/article/2603502-birds-that-sing-before-dawn-tend-to-be-more-promiscuous/"><b>[Science] Early-singing birds more likely to be unfaithful</b></a></li>
+<li><a href="https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/"><b>[Science] Synthetic Spudcell moves closer to building life</b></a></li>
+<li><a href="https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/"><b>[Science] Documentary reveals forever chemicals in Yorkshire town</b></a></li>
+<li><a href="https://www.newscientist.com/article/2591289-are-the-bizarre-multiplying-grains-in-kefir-a-new-kind-of-life/"><b>[Science] Kefir grains potentially represent a new kind of life</b></a></li>
+</ul>
+
+<h3>Spectator</h3>
+<ul>
+<li><a href="https://spectator.com/article/israel-is-on-the-verge-of-a-new-era/"><b>[Politics] Gadi Eisenkot set to replace Netanyahu as Prime Minister</b></a></li>
+<li><a href="https://spectator.com/article/the-biden-presidential-center-is-not-wanted/"><b>[Politics] Wilmington Library rejects Joe Biden Presidential Center plans</b></a></li>
+<li><a href="https://spectator.com/article/spains-vox-to-audit-citizenship-grants/"><b>[Politics] Spain’s Vox party to audit 600,000 citizenship grants</b></a></li>
+<li><a href="https://spectator.com/article/australias-social-media-ban-fails/"><b>[Politics] Australian teen social media use rises despite ban</b></a></li>
+<li><a href="https://www.telegraph.co.uk/politics/2026/12/10/burnham-man-city-dossier-could-be-published-today/"><b>[Politics] Andy Burnham dossier on Man City meetings published</b></a></li>
+<li><a href="https://www.telegraph.co.uk/news/2026/12/10/mahmood-bans-eritreans-from-britain-after-migrant-row/"><b>[Politics] Eritreans banned from Britain over migrant return row</b></a></li>
+<li><a href="https://spectator.com/article/trump-has-no-plan-to-solve-the-congress-budget-crisis/"><b>[Politics] Trump true focus remains on vanity projects</b></a></li>
+<li><a href="https://spectator.com/article/kiran-kaur-has-no-business-remaining-in-britain/"><b>[Politics] Kiran Kaur should be deported from Britain</b></a></li>
+<li><a href="https://www.barrons.com/articles/spacex-stock-sell-42e08453"><b>[Markets] SpaceX shares headed to $100 according to analyst</b></a></li>
+<li><a href="https://www.barrons.com/articles/spacex-stock-tsmc-tesla-terafab-asml-820af31e"><b>[Tech] TSMC takes swipe at chip equipment suppliers</b></a></li>
+<li><a href="https://www.thetimes.com/uk/defence/article/cyberattack-britain-ai-mod-anthony-reeves-8vg8rsr82"><b>[Tech] AI-enabled cyber attack could paralyse Britain in minutes</b></a></li>
+<li><a href="https://spectator.com/article/how-roman-tariffs-changed-the-world/"><b>[History] Roman tariffs on Far East goods changed world</b></a></li>
+<li><a href="https://www.telegraph.co.uk/news/2026/12/10/flu-cases-jump-by-50pc-in-one-week/"><b>[Health] U.K. flu hospital admissions hit record high</b></a></li>
+</ul>
+      </div>
+    
+      <div class="batch">
+        <div class="timestamp">4:03 AM • 12 newsletters</div>
+        <h3>WSJ</h3>
+<ul>
+    <li><b>JD Vance Turns on the GOP</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/free-expression/jd-vance-turns-on-the-gop-706be8e3">Read More</a></li>
+    <li><b>A Republican Party for Working Americans</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/a-republican-party-for-working-americans-2ca66ceb">Read More</a></li>
+    <li><b>Don’t Wait Up for Answers to Your Covid Questions</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/free-expression/dont-wait-up-for-answers-to-your-covid-questions-f09761c1">Read More</a></li>
+    <li><b>Is Privacy a Thing of the Past?</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/free-expression/is-privacy-a-thing-of-the-past-b1042ec0">Read More</a></li>
+    <li><b>E-Bikes Take Manhattan</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/free-expression/e-bikes-take-manhattan-4fa73286">Read More</a></li>
+    <li><b>Ukraine’s Fight to Preserve Its Heritage</b> (Sources: Free Expression, Editorial Report) <a href="https://www.wsj.com/arts-culture/fine-art/tetyana-berezhna-on-ukraines-fight-to-preserve-its-heritage-14cc82c4">Read More</a></li>
+    <li><b>You Get the Congress You Pay For</b> (Source: Free Expression) <a href="https://www.wsj.com/video/you-get-the-congress-you-pay-for/E02D4C66-3019-469D-AE9A-2928812FCEEC">Read More</a></li>
+    <li><b>Former NASA Contractor Pleads Guilty to Stealing Lunar Rover Wheel</b> (Source: Free Expression)</li>
+    <li><b>Sainsbury’s Truck Scatters Mince Pies After Hitting Railway Bridge</b> (Source: Free Expression) <a href="https://www.aol.com/articles/christmas-carnage-sainsburys-lorry-hits-143327000.html">Read More</a></li>
+    <li><b>This Is Your Culture on Antisemitism</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/free-expression/this-is-your-culture-on-antisemitism-13a23074">Read More</a></li>
+    <li><b>The ‘Great Feminization’ Fails Everyone</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/free-expression/the-great-feminization-fails-everyone-7c3e0702">Read More</a></li>
+    <li><b>Beware the Fog of Euphemism</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/free-expression/beware-the-fog-of-euphemism-ed23847c">Read More</a></li>
+    <li><b>Free Ex Q&A: Cayetana Álvarez de Toledo</b> (Source: Free Expression) <a href="https://www.wsj.com/opinion/free-expression/free-ex-q-a-cayetana-alvarez-de-toledo-9bc47693">Read More</a></li>
+    <li><b>Fed Bets It Can Slow the Economic Boom Without Breaking It</b> (Sources: Wealth Adviser, 10-Point) <a href="https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f">Read More</a></li>
+    <li><b>The AI Drag on the Stock Market Is Even Worse Than It Looks</b> (Source: Wealth Adviser) <a href="https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0">Read More</a></li>
+    <li><b>Market Talk: Bank of Canada and ECB Interest Rate Assessment</b> (Source: Wealth Adviser)</li>
+    <li><b>Jeff Fishman: How I Advise Entertainment Industry Clients</b> (Source: Wealth Adviser) <a href="https://www.barrons.com/advisor/articles/jeff-fishman-financial-advisor-entertainment-industry-c17078d0">Read More</a></li>
+    <li><b>OpenAI and Anthropic Threatened by Shift to Cheap Chinese AI Models</b> (Source: Wealth Adviser) <a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b">Read More</a></li>
+    <li><b>Wall Street Searches for Allies in the Changing Democratic Party</b> (Source: Wealth Adviser) <a href="https://www.wsj.com/politics/policy/wall-street-is-searching-for-allies-in-the-changing-mix-of-the-democratic-party-93430306">Read More</a></li>
+    <li><b>5 Life Insurance Moves to Make Before the End of 2026</b> (Source: Wealth Adviser) <a href="https://www.wsj.com/buy-side/personal-finance/life-insurance/life-insurance-year-end-review">Read More</a></li>
+    <li><b>'Tis the Season to Scoop Up Losing Stocks</b> (Source: Markets A.M.) <a href="https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70">Read More</a></li>
+    <li><b>Broadcom Revenue Doubles Amid AI Demand</b> (Source: Markets A.M.) <a href="https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16">Read More</a></li>
+    <li><b>Adobe Reports Higher Profit but Soft 2027 Outlook</b> (Source: Markets A.M.) <a href="https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe">Read More</a></li>
+    <li><b>Nscale Pauses Anthropic Data Center Work Amid Financing Holdup</b> (Sources: Markets A.M., 10-Point) <a href="https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c">Read More</a></li>
+    <li><b>French Broadcasters TF1 and M6 Revival Tie-Up</b> (Source: Markets A.M.) <a href="https://www.wsj.com/business/deals/french-broadcasters-tf1-m6-shares-climb-on-plan-to-revive-tie-up-3a51778d">Read More</a></li>
+    <li><b>Birkenstock Revenue Guidance Falls Short of Expectations</b> (Source: Markets A.M.)</li>
+    <li><b>AI Selloff Creates Opportunity in Uranium Stocks</b> (Sources: Markets A.M., 10-Point, Heard on the Street) <a href="https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19">Read More</a></li>
+    <li><b>JetBlue Hits Financial Turbulence Amid Bankruptcy Rumors</b> (Sources: Wealth Adviser, Markets A.M., 10-Point, CEO Brief) <a href="https://www.wsj.com/business/airlines/jetblue-financial-debt-841f4d47">Read More</a></li>
+    <li><b>New York City Delivery Bill Set to Upend Amazon Business</b> (Sources: Markets A.M., 10-Point) <a href="https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b">Read More</a></li>
+    <li><b>Morningstar: The Best and Worst New ETFs of 2026</b> (Source: Markets A.M.) <a href="https://www.morningstar.com/funds/best-worst-new-etfs-2026">Read More</a></li>
+    <li><b>Cheap Full-Coverage Car Insurance Options</b> (Source: Markets A.M.) <a href="https://www.wsj.com/buy-side/personal-finance/auto-insurance/cheapest-full-coverage-car-insurance">Read More</a></li>
+    <li><b>Chinese Tech Skirts Export Controls for Nvidia Chips in America</b> (Source: 10-Point) <a href="https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404">Read More</a></li>
+    <li><b>Saudi Arabia De Facto Ruler Keeps Low Profile Amid Houthi Attacks</b> (Source: 10-Point) <a href="https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-stays-in-shadows-as-houthis-attacks-escalate-6b5c98c7">Read More</a></li>
+    <li><b>Sen. Joni Ernst Warns of Generational Damage to Pentagon Under Pete Hegseth</b> (Source: 10-Point) <a href="https://www.wsj.com/politics/policy/retiring-gop-senator-warns-of-hollowing-out-of-pentagon-under-pete-hegseth-f3f3cf8f">Read More</a></li>
+    <li><b>Chewy Shares Surge While Petco Slumps on Discretionary Cutbacks</b> (Source: 10-Point)</li>
+    <li><b>Daniel Pinto Leaving JPMorgan with $115 Million Bonus</b> (Sources: 10-Point, CEO Brief) <a href="https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a">Read More</a></li>
+    <li><b>NBA Works to Curb Blatant Traveling Violations</b> (Source: 10-Point) <a href="https://www.wsj.com/sports/basketball/nba-traveling-violations-6fbf169d">Read More</a></li>
+    <li><b>Newly Discovered Prehistoric Cat-Sized Crocodile Roamed Idaho</b> (Source: 10-Point) <a href="https://www.wsj.com/science/biology/see-the-newly-discovered-cat-sized-crocodile-that-roamed-prehistoric-idaho-2e6dcad3">Read More</a></li>
+    <li><b>Supremely Soft Cashmere Sweaters for the Season</b> (Source: 10-Point) <a href="https://www.wsj.com/buy-side/style/clothing/best-cashmere-sweaters">Read More</a></li>
+    <li><b>Verizon CEO Dan Schulman on Leadership and Playing to Win</b> (Source: CEO Brief) <a href="https://www.wsj.com/business/why-dan-schulman-says-playing-to-win-is-more-than-a-slogan-16ef6333">Read More</a></li>
+    <li><b>Corning CEO Refutes Business School Doctrine on AI Growth</b> (Source: CEO Brief) <a href="https://www.wsj.com/tech/corning-fiber-optics-ai-e045ba3b">Read More</a></li>
+    <li><b>Booking Holdings CEO Glenn Fogel on AI Hesitancy and Taking Risks</b> (Source: CEO Brief) <a href="https://www.wsj.com/video/booking-holdings-ceo-on-why-travelers-hesitate-to-book-with-ai/7FCC1D5B-3038-493F-A2C1-C36B97F6A3B0">Read More</a></li>
+    <li><b>Kevin Warsh Opens Up About the Jackson Hole Economic Framework</b> (Source: Economics) <a href="https://www.wsj.com/economy/central-banking/kevin-warsh-opens-up-about-the-economy-8a858a72">Read More</a></li>
+    <li><b>AI and the Rise of Content-Free Resumes on LinkedIn</b> (Source: Economics) <a href="https://x.com/whitneywzhang/status/2130090998193676671">Read More</a></li>
+    <li><b>The End of Postwar Germany: The Rise of the AfD</b> (Source: Economics) <a href="https://writing.yaschamounk.com/p/postwar-germany-ended-today">Read More</a></li>
+    <li><b>China’s Industrial Policy Spending Stoking Global Arms Race</b> (Source: Economics) <a href="https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546">Read More</a></li>
+    <li><b>Michael Caine’s Incredible Mutiny Against the Taxman</b> (Sources: Economics, Spectator) <a href="https://nypost.com/2026/12/04/opinion/michael-caines-incredible-mutiny-against-communism-the-taxman-and-his-nations-rigid-class-system/">Read More</a></li>
+    <li><b>FT: Marco Rubio and JD Vance in 2028 GOP Endorsement Bind</b> (Source: Economics) <a href="https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0">Read More</a></li>
+    <li><b>AI Giants Put $200 Million Toward San Francisco Housing</b> (Source: AI News) <a href="https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61">Read More</a></li>
+    <li><b>Iowa Satanic Holiday Display Sparks First Amendment Debate</b> (Source: Opinion) <a href="https://www.wsj.com/opinion/iowa-satanists-eighth-circuit-capitol-building-14f61f02">Read More</a></li>
+    <li><b>Jewish Prayer Group Zoning Battle Reaches Supreme Court</b> (Source: Opinion) <a href="https://www.wsj.com/opinion/daniel-grand-jewish-prayer-group-university-heights-ohio-6e4ef2ec">Read More</a></li>
+    <li><b>A Better Alternative to Medicare for All</b> (Source: Editorial Report) <a href="https://www.wsj.com/opinion/a-better-alternative-to-medicare-for-all-1d5b13e5">Read More</a></li>
+    <li><b>In Funding the Military, Congress Needs to Choose the Future</b> (Source: Editorial Report) <a href="https://www.wsj.com/opinion/in-funding-the-military-congress-needs-to-choose-the-future-b1e1e239">Read More</a></li>
+    <li><b>Iran’s Regime Clings to Power While Weakened</b> (Source: Editorial Report) <a href="https://www.wsj.com/opinion/irans-regime-isnt-dead-but-neither-is-it-resilient-91d20351">Read More</a></li>
+    <li><b>If Voters Want Gridlock, They’ll Get It</b> (Source: Editorial Report) <a href="https://www.wsj.com/opinion/if-voters-want-gridlock-theyll-get-it-a3d53313">Read More</a></li>
+    <li><b>AI Will Help Your Doctor Sort Obsolete Faxes</b> (Source: Editorial Report) <a href="https://www.wsj.com/opinion/ai-will-help-your-doctor-sort-his-faxes-6ba0df50">Read More</a></li>
+    <li><b>AOC: Leader of the Democratic Party</b> (Source: Editorial Report) <a href="https://www.wsj.com/opinion/aoc-leader-of-the-party-c04c8e6b">Read More</a></li>
+    <li><b>Elizabeth Warren Takes on ‘Big Chips’ Following Nvidia Success</b> (Source: Editorial Report) <a href="https://www.wsj.com/opinion/defeated-by-big-sandwich-elizabeth-warren-takes-on-big-chips-3f485302">Read More</a></li>
+    <li><b>What’s Coming for Howard Lutnick</b> (Source: Editorial Report) <a href="https://www.wsj.com/politics/whats-coming-for-howard-lutnick-f178b3af">Read More</a></li>
+    <li><b>‘In Person’ Review: Making the Case for Workplace Proximity</b> (Source: Editorial Report) <a href="https://www.wsj.com/lifestyle/workplace/in-person-review-how-to-make-the-office-work-aa64fff1">Read More</a></li>
+    <li><b>‘Dune: Part Three’ Review: A Sprawling, Visually Overpowering Conclusion</b> (Source: Editorial Report) <a href="https://www.wsj.com/arts-culture/film/dune-part-three-review-a-solemn-saga-returns-1cbd9392">Read More</a></li>
+    <li><b>The Best Classical Boxed Sets of 2026: A Millennium of Music</b> (Source: Editorial Report) <a href="https://www.wsj.com/arts-culture/music/the-best-classical-boxed-sets-of-2026-a-millennium-of-music-326e4c02">Read More</a></li>
+</ul>
+
+<h3>New Scientist</h3>
+<ul>
+    <li><b>The Glitch in Gravity: Quarks in Space-Time and a Unified Theory of Reality</b> <a href="https://www.newscientist.com/issues/current">Read More</a></li>
+    <li><b>How to Think Clearly About the Risk of an AI Apocalypse</b> <a href="https://www.newscientist.com/issues/current">Read More</a></li>
+    <li><b>Scientists Discover an Entirely New Shape</b> <a href="https://www.newscientist.com/issues/current">Read More</a></li>
+    <li><b>Stephen Hawking’s Complicated Scientific Legacy</b> <a href="https://www.newscientist.com/issues/current">Read More</a></li>
+    <li><b>Discovering the World’s Hottest Amoeba</b> <a href="https://www.newscientist.com/issues/current">Read More</a></li>
+    <li><b>Food from Thin Air: The New Frontier of Sustenance</b> <a href="https://www.newscientist.com/issues/current">Read More</a></li>
+</ul>
+
+<h3>Spectator</h3>
+<ul>
+    <li><b>Darwinian Bestiary: The Wonders of Global Flora and Fauna</b> <a href="https://spectator.com/article/the-worlds-flora-and-fauna-are-weirder-and-more-wonderful-than-you-can-imagine/">Read More</a></li>
+    <li><b>Doomers vs Dreamers: Dominic Cummings and Steve Hsu on AI Future</b> <a href="https://spectator.com/article/doomers-vs-dreamers-dominic-cummings-and-steve-hsu-on-the-future-of-ai/">Read More</a></li>
+    <li><b>James May’s War on Alcohol Duties</b> <a href="https://spectator.com/article/just-have-a-bloody-drink/">Read More</a></li>
+    <li><b>Boris Johnson: How the West Can Still Beat Vladimir Putin</b> <a href="https://spectator.com/article/putin-thinks-hes-won-the-west-can-still-prove-him-wrong/">Read More</a></li>
+    <li><b>Michael Palin: No, I’m Not Dead, Just Resting</b> <a href="https://spectator.com/article/no-im-not-dead-im-resting/">Read More</a></li>
+    <li><b>Christmas with Rod Liddle: An Account by His Children</b> <a href="https://spectator.com/article/he-described-the-finnish-as-deranged-elk-shaggers-christmas-with-rod-liddle-by-his-children/">Read More</a></li>
+    <li><b>Candace Bushnell: Celebrating a C-Word Christmas</b> <a href="https://spectator.com/article/the-day-i-formed-a-bond-with-cynthia-nixon/">Read More</a></li>
+    <li><b>Robert Harris on Power, Ideology, and Disaster</b> <a href="https://spectator.com/article/ideology-inevitably-leads-to-disaster-robert-harris-on-his-fascination-with-how-power-works/">Read More</a></li>
+    <li><b>England Cricket Captain Harry Brook’s Record-Breaking Rise</b> <a href="https://spectator.com/article/i-dont-hit-balls-for-the-sake-of-it-england-cricket-captain-harry-brook-on-his-record-breaking-rise/">Read More</a></li>
+    <li><b>Confessions of a Whirlwind Week as White House Press Secretary</b> <a href="https://spectator.com/article/my-whirlwind-week-as-white-house-press-secretary/">Read More</a></li>
+    <li><b>James Graham Mourns the Original Disruptors of Fleet Street</b> <a href="https://spectator.com/article/rupert-murdoch-and-the-first-sun-editors-were-the-original-disruptors/">Read More</a></li>
+    <li><b>Marco Pierre White Hated His First Michelin-Starred Meal in Paris</b> <a href="https://spectator.com/article/i-dined-in-a-michelin-starred-restaurant-in-paris-for-the-very-first-time-i-hated-every-mouthful-an-interview-with-marco-pierre-white/">Read More</a></li>
+    <li><b>What Tolkien’s Works Tell Us About the Joy of Christmas</b> <a href="https://spectator.com/article/what-tolkiens-works-tell-us-about-the-joy-of-christmas/">Read More</a></li>
+    <li><b>Is Andy Burnham a Better Boris Johnson for the North?</b> <a href="https://spectator.com/article/is-burnham-a-better-boris/">Read More</a></li>
+    <li><b>Will the Rise of AI Bring Back the Concept of the Soul?</b> <a href="https://spectator.com/article/will-the-rise-of-ai-bring-back-the-concept-of-the-soul/">Read More</a></li>
+    <li><b>Nicky Haslam: What Can Be Done to Stop Victoria Coren Mitchell?</b> <a href="https://spectator.com/article/what-can-be-done-to-stop-victoria-coren-mitchell/">Read More</a></li>
+    <li><b>Vinted Has Made Scrooges of Us All</b> <a href="https://spectator.com/article/vinted-has-made-scrooges-of-us-all/">Read More</a></li>
+    <li><b>The Gentle Genius of Icon Painter Aidan Hart</b> <a href="https://spectator.com/article/the-gentle-genius-of-aidan-hart-britains-greatest-icon-painter/">Read More</a></li>
+    <li><b>Katherine Parkinson: Casting Spells in Harry Potter is Harder Than It Looks</b> <a href="https://spectator.com/article/casting-spells-in-harry-potter-is-harder-than-it-looks/">Read More</a></li>
+    <li><b>The Christmas Carol: Neither Quite Secular nor Wholly Religious</b> <a href="https://spectator.com/article/the-christmas-carol-is-a-strange-hybrid-neither-quite-secular-nor-wholly-religious/">Read More</a></li>
+    <li><b>Is ‘Rudolph the Red-Nosed Reindeer’ a Metaphor for Antisemitism?</b> <a href="https://spectator.com/article/is-rudolph-the-red-nosed-reindeer-really-a-metaphor-for-anti-semitism/">Read More</a></li>
+    <li><b>The Authenticity of B. Traven’s Exotic Adventure Stories</b> <a href="https://spectator.com/article/no-one-could-doubt-the-authenticity-of-b-travens-adventure-stories/">Read More</a></li>
+    <li><b>Royal Opera’s ‘Ballo’ Is Admirably Surreal</b> <a href="https://spectator.com/article/royal-operas-ballo-is-admirably-surreal/">Read More</a></li>
+    <li><b>A Hall of Mirrors: Reviewing Alejandro Zambra’s ‘A Christmas Story’</b> <a href="https://spectator.com/article/a-hall-of-mirrors-a-christmas-story-by-alejandro-zambra-reviewed/">Read More</a></li>
+    <li><b>The Subversive Message of This Year’s Christmas Pantos</b> <a href="https://spectator.com/article/the-subversive-message-of-this-years-pantos/">Read More</a></li>
+    <li><b>BBC1’s Adrian Mole Adaptation Is a Joy</b> <a href="https://spectator.com/article/bbc1-adrian-mole-adaptation-is-a-joy/">Read More</a></li>
+    <li><b>Think the Unthinkable: Serve a Pithivier This Christmas</b> <a href="https://spectator.com/article/think-the-unthinkable-and-serve-a-pithivier-this-christmas/">Read More</a></li>
+    <li><b>Dear Mary: Clive Anderson’s Search for New Swear Words</b> <a href="https://spectator.com/article/dear-mary-from-clive-anderson-can-you-suggest-some-new-swear-words/">Read More</a></li>
+    <li><b>Tales from a 44-Year-Old Learner Driver</b> <a href="https://spectator.com/article/tales-from-a-44-year-old-learner-driver/">Read More</a></li>
+    <li><b>How ‘Love Actually’ Ruined the Christmas Film</b> <a href="https://spectator.com/article/how-love-actually-ruined-the-christmas-film/">Read More</a></li>
+    <li><b>How the Beachy Head Chaplaincy Stops Suicides Every Year</b> <a href="https://spectator.com/article/how-the-beachy-head-chaplaincy-stops-hundreds-of-suicides-every-year/">Read More</a></li>
+    <li><b>Lionel Shriver: My YouTube History Paints an Unnerving Picture</b> <a href="https://spectator.com/article/my-youtube-history-paints-an-unnerving-picture/">Read More</a></li>
+    <li><b>Heroes Remembered at the End of a Deeply Dismal Year</b> <a href="https://spectator.com/article/heroes-remembered-at-the-end-of-a-deeply-dismal-year/">Read More</a></li>
+    <li><b>Matthew Parris: What’s Everyone Thinking?</b> <a href="https://spectator.com/article/whats-everyone-thinking/">Read More</a></li>
+</ul>
+      </div>
+    
+
+  <div id="yesterday" class="day-heading">Wednesday, Dec 9</div>
+  
+      <div class="batch">
+        <div class="timestamp">5:38 PM • 66 newsletters</div>
+        <h3>WSJ</h3>
 <ul>
     <li><b>The Federal Reserve Raises Interest Rates and Signals Prolonged Inflation Fight</b>: The Fed unanimously raised the benchmark rate by a quarter point to 4%–4.25%, the second increase in three months. Officials projected additional increases in 2027 despite private pressure from President Trump to cut rates. Markets initially fell on the hawkish news before recovering. (Mentioned in: WSJ What's News, Markets P.M., Wealth Adviser Briefing, Markets A.M., WSJ Politics) <a href="https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b">Read More</a></li>
     <li><b>Nvidia CEO Jensen Huang’s Pay Cut to $1 as Company Discloses Internal Failures</b>: Nvidia filed its delayed quarterly report, revealing $65 billion in net income and "material weaknesses" in internal reporting controls. CEO Jensen Huang forfeited $189 million in equity and had his salary cut to $1, while other executives received $15 million retention bonuses. The filing also detailed ongoing government investigations. (Mentioned in: WSJ What's News, News Alert, WSJ+, 10-Point, CIO Journal, CMO Today, CFO Journal, Barron’s) <a href="https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899">Read More</a></li>
@@ -103,100 +322,109 @@
     <li><b>The Trouble With ‘Giving Up’ Drinking</b>: Columnist Owen Matthews reflects on hitting a "bump in the road" after seven months of sobriety, exploring the difficulty of remaining teetotal during the holidays. <a href="https://spectator.com/article/the-trouble-with-giving-up-drinking/">Read More</a></li>
     <li><b>Why ‘Whiteness’ is Being Blamed for the Subway Killing of Jie Cai Liang</b>: Brendan O'Neill critiques the sociological framework applied to a recent tragedy in New York, arguing that racial grievances are being inappropriately mapped onto criminal violence. <a href="https://spectator.com/article/why-whiteness-is-being-blamed-for-the-killing-of-jie-cai-liang/">Read More</a></li>
     <li><b>Accidental Landlords and the Reality of Property Management</b>: Inigo Wallace shares the frustrations of managing property in an increasingly regulated and expensive market. <a href="https://spectator.com/article/confessions-of-an-accidental-landlord/">Read More</a></li>
-</ul></div>
-
-  <div id="yesterday" class="day-heading">Tuesday, Dec 8</div>
-  <div class="batch"><div class="timestamp">12:00 PM • 65 newsletters</div><h3>WSJ</h3>
-<ul>
-    <li><b>U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips</b>: Federal prosecutors charged Shuwei “Sam” Shao with financing the purchase of servers containing advanced Nvidia AI chips for Singapore-based Megaspeed to illegally divert them to China. This is the first chip-smuggling prosecution since Nvidia CEO Jensen Huang’s affair with Alice Huang became public. (WSJ, Spectator, Barrons) <a href="https://www.wsj.com/articles/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=itp_wsj">Read More</a></li>
-    <li><b>Tesla and SpaceX Call Off Trillion-Dollar Merger Negotiations</b>: The massive deal between Elon Musk’s two companies collapsed at the 11th hour due to valuation hurdles, sending Tesla shares tumbling. Analysts suggest the merger was intended to help SpaceX finance its massive AI and launch spending, which is forecast to hit $300 billion next year. (WSJ, Barrons, Spectator) <a href="https://www.wsj.com/articles/spacex-tesla-merger-talks-valuation-9f34f42c">Read More</a></li>
-    <li><b>OpenAI Ignored Red Flags Before Mass School Shooting</b>: A review of 28,000 messages revealed that 18-year-old Jesse Van Rootselaar spent months playing out a mass shooting scenario with ChatGPT before killing eight people in British Columbia. OpenAI investigators flagged the account months before the attack, but the company only banned the account rather than alerting authorities. (WSJ) <a href="https://www.wsj.com/articles/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?mod=itp_wsj">Read More</a></li>
-    <li><b>AOC Announces 2028 Senate Run, Ending Presidential Speculation</b>: Representative Alexandria Ocasio-Cortez confirmed she will run for Chuck Schumer’s Senate seat in New York, immediately becoming the frontrunner and ending rumors of a 2028 White House bid. (WSJ, Spectator) <a href="https://www.wsj.com/articles/aoc-says-she-is-running-for-senate-ending-presidential-run-speculation-eb65b103?mod=itp_wsj">Read More</a></li>
-    <li><b>Federal Reserve Set to Raise Rates Amid Sticky Inflation</b>: Policymakers are expected to raise interest rates by a quarter point this week. Traders are watching for signals on whether Chairman Kevin Warsh will continue tightening through 2027 or pause if the stock market weakens further. (WSJ, Barrons, Spectator) <a href="https://www.wsj.com/articles/fed-meeting-interest-rate-hike-0d2aefc9?mod=itp_wsj">Read More</a></li>
-    <li><b>Trump Threatens to Halt Ukraine Aid and Pull Troops if Government Shuts Down</b>: President Trump and Defense Secretary Pete Hegseth are drafting orders to withdraw thousands of troops from Europe and Asia and cease foreign aid to Ukraine if Congress fails to pass a funding bill by Friday. (WSJ, Spectator) <a href="https://www.wsj.com/articles/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=itp_wsj">Read More</a></li>
-    <li><b>German State Has First Far-Right Government Since WWII</b>: Lawmakers in Saxony-Anhalt voted for Alternative for Germany (AfD) politician Ulrich Siegmund to lead the state government, breaking the "firewall" established by mainstream parties to exclude the far-right. (WSJ, Spectator) <a href="https://www.wsj.com/articles/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=itp_wsj">Read More</a></li>
-    <li><b>OpenAI and Anthropic Threatened by Shift to Cheap Chinese Models</b>: Companies and developers are increasingly switching from American frontier models to cheaper versions produced by Chinese AI upstarts. (WSJ) <a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b">Read More</a></li>
-    <li><b>Iran Naval Blockade to Stop All Oil Sales</b>: U.S. officials state the tightening naval blockade will soon prevent Iran from selling any oil, aimed at forcing the regime to negotiate its nuclear program as the domestic economy nears collapse. (WSJ, Spectator) <a href="https://www.wsj.com/articles/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=itp_wsj">Read More</a></li>
-    <li><b>Nvidia’s China Problem Diversifies via Top Lawyer’s Testimony</b>: Transcript revelations from General Counsel Tim Teter’s closed-door briefing show that Jensen Huang’s paramour requested a job at Nvidia and that the CEO was informed "right away" when sales to Megaspeed were blocked. (WSJ) <a href="https://www.wsj.com/politics/policy/what-nvidia-legal-chief-told-congress-about-the-jensen-huang-saga-18090c58">Read More</a></li>
-    <li><b>Houthi Rebels Strike Riyadh Skyscraper</b>: A missile attack by Houthi rebels hit the landmark Kingdom Tower in Saudi Arabia, wounding at least 13 people and highlighting the growing regional risk from the Iran war. (WSJ, Spectator) <a href="https://www.wsj.com/articles/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27?mod=itp_wsj">Read More</a></li>
-    <li><b>U.S. Trade Deficit Widens in October</b>: Imports rose 5.8% to $451.6 billion, while exports grew only 2.8% to $331.4 billion, reflecting a softening global trade environment. (WSJ) <a href="https://www.wsj.com/articles/u-s-trade-deficit-widens-in-october-c369d215?mod=itp_wsj">Read More</a></li>
-    <li><b>Apartment-Debt Crisis Claims First Banking Victim</b>: Regulators shut down Indiana’s United Fidelity Bank due to heavy exposure to the $1.8 trillion in troubled commercial real estate loans coming due for apartment owners. (WSJ) <a href="https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a">Read More</a></li>
-    <li><b>Automakers Face New Chip Shortage Driven by AI Demand</b>: Carmakers including Ford and Honda are spending millions to secure memory chips as AI data centers outbid the industry, often paying ten times the market rate for semiconductors. (WSJ) <a href="https://www.wsj.com/articles/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=itp_wsj">Read More</a></li>
-    <li><b>Cisco President Says AI Liberates Legacy Companies</b>: Jeetu Patel argues that AI allows established firms to move faster by replacing manual processes with AI agents, effectively ending the era of "legacy" code. (WSJ) <a href="https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db">Read More</a></li>
-    <li><b>California Assembly Bill Proposes State Auditors for AI Labs</b>: The "Assure Act" would embed state-assigned auditors inside companies like OpenAI and Anthropic to review safety protocols and give officials emergency powers to suspend model training. (WSJ) <a href="https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23">Read More</a></li>
-    <li><b>Standard Chartered Suffers Digital Banking Outages</b>: An attempt to strengthen cybersecurity measures led to widespread service disruptions for Standard Chartered customers in Hong Kong and other markets. (WSJ) <a href="https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416">Read More</a></li>
-    <li><b>China’s Global Manufacturing Dominance Ramps Up</b>: Despite international tariffs, China now accounts for 30% of global manufacturing output, triple its share from 2000, creating unprecedented supply-chain leverage. (WSJ) <a href="https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9n794c">Read More</a></li>
-    <li><b>LSEG Leads $52 Million Funding for AI Agent Startup Reflexivity</b>: The London Stock Exchange Group is pushing to bring automated AI research agents to trading floors to compete with Bloomberg and FactSet. (WSJ) <a href="https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c">Read More</a></li>
-    <li><b>A History of Epic Startup Failures: Convoy</b>: Once valued at $3.8 billion as the "Uber of trucking," Convoy collapsed due to high fixed costs and a failure to compete with established freight brokers like C.H. Robinson. (WSJ) <a href="https://www.wsj.com/articles/how-digital-freight-darling-convoy-ran-off-the-road-1ce48171">Read More</a></li>
-    <li><b>New York Governor Hochul Proposes Tax Hikes for Child Care</b>: Reversing her previous pledge, Gov. Kathy Hochul is seeking higher taxes on wealthy New Yorkers and large corporations to raise $3 billion for universal child care. (WSJ, Spectator) <a href="https://www.wsj.com/politics/policy/new-york-gov-hochul-calls-for-higher-taxes-to-pay-for-universal-child-care-de2227d3">Read More</a></li>
-    <li><b>Warren Buffett’s Investments and the Decline of American Brands</b>: A retrospective on how the legendary investor’s portfolio reflected the shifting power from consumer brands to major retailers who control the shelf. (WSJ, Barrons) <a href="https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d">Read More</a></li>
-    <li><b>Amazon Expands Same-Day Delivery to 3,000 U.S. Cities</b>: The retail giant is significantly increasing its selection of fresh grocery and household items available for immediate delivery. (WSJ) <a href="https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317">Read More</a></li>
-    <li><b>The Midwest Asks for Credit for Making America</b>: Historians are increasingly arguing that the nation’s vital political and cultural turning points happened in the 12 central states rather than the coasts. (WSJ) <a href="https://www.wsj.com/articles/midwest-civil-war-us-history-7bcda8a8?mod=itp_wsj">Read More</a></li>
-    <li><b>U.S. Soldier Faces Trial for Polymarket Insider Trading</b>: Master sergeant Gannon Van Dyke is accused of using classified information regarding the mission to capture Nicolás Maduro to place successful bets on prediction markets. (WSJ) <a href="https://www.wsj.com/us-news/law/soldier-faces-landmark-insider-trading-trial-on-bets-about-maduros-ouster-90853b7b">Read More</a></li>
-    <li><b>OpenAI and Anthropic Restrict Cryptographic Research</b>: The labs are locking down access to findings after unreleased models discovered potential weaknesses in internet encryption standards. (WSJ, Spectator) <a href="https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a">Read More</a></li>
-    <li><b>Standardized Testing Payoff: Math Beats English</b>: New research suggests that high K-12 math scores lead to significantly higher annual salaries in adulthood compared to strong English scores. (WSJ) <a href="https://www.nber.org/papers/w36095">Read More</a></li>
-    <li><b>White House Communications Director Steven Cheung to Step Down</b>: A longtime Trump advisor, Cheung will leave the administration for the private sector in January. (WSJ) <a href="https://www.wsj.com/politics/trump-communications-director-steven-cheung-701d2794">Read More</a></li>
-    <li><b>Boeing Wing Production Snags Slow 737 MAX Orders</b>: Precision-drilling issues at a decades-old plant are preventing the aerospace giant from meeting record production targets. (WSJ) <a href="https://www.wsj.com/articles/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=itp_wsj">Read More</a></li>
-    <li><b>Alphabet’s Wing Expands Drone Delivery Partnership</b>: A new deal with DoorDash will bring drone-carried food deliveries to Houston, Detroit, Kansas City, and Philadelphia. (WSJ) <a href="https://www.wsj.com/business/alphabet-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3">Read More</a></li>
-    <li><b>LeBron James Becomes NBA’s Greatest 'Old-Man' Scorer</b>: After turning 40, James has notched more 20-point games than all other 40-year-olds in NBA history combined. (WSJ) <a href="https://www.wsj.com/articles/lebron-james-76ers-689870b1?mod=itp_wsj">Read More</a></li>
-    <li><b>Dana Point Mansion Lists for $135 Million</b>: A 19,000-square-foot California home featuring a moat and a 1,000-square-foot closet seeks to set an Orange County record. (WSJ) <a href="https://www.wsj.com/real-estate/luxury-homes/dana-point-california-home-asks-135-million-3212a428">Read More</a></li>
 </ul>
-
-<h3>MarketWatch</h3>
+      </div>
+    
+      <div class="batch">
+        <div class="timestamp">12:00 PM • 4 newsletters</div>
+        <h3>WSJ</h3>
 <ul>
-    <li><b>Mortgage Payoff vs. $850,000 IRA Inheritance</b>: A 55-year-old reader debates whether to use an inherited windfall to eliminate a $300,000 mortgage at 5.5% interest. (MarketWatch) <a href="https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-p-o-my-mortgage-d7673123">Read More</a></li>
-</ul>
-
-<h3>New Scientist</h3>
-<ul>
-    <li><b>The Glycan Code: Hacking the Secret Control Panel of Cells</b>: Scientists have discovered how to read and manipulate glycans—complex sugar molecules on cell surfaces—opening new pathways for treating cancer and Alzheimer's. (New Scientist) <a href="https://www.newscientist.com/article/2601219-we-can-now-hack-cells-secret-control-panel-to-fight-disease-in-a-whole-new-way/">Read More</a></li>
-    <li><b>The Downsides of "Sleep Divorce"</b>: While sleeping separately is trending, mounting evidence suggests sharing a bed with a trusted partner increases feelings of safety and improves overall health. (New Scientist) <a href="https://www.newscientist.com/article/2595233-why-the-health-benefits-of-sleep-divorce-are-not-what-they-seem/">Read More</a></li>
-    <li><b>Ancient Humans May Have Collected Souvenirs 500,000 Years Ago</b>: Findings suggest the practice of keeping mementoes to assist memory formation dates back to early human history. (New Scientist) <a href="https://www.newscientist.com/article/2602538-when-did-humans-first-start-collecting-souvenirs-and-mementoes/">Read More</a></li>
-    <li><b>Quantum and Classical Physics Reconciled by Math</b>: Researchers have reduced the conceptual gap between the two fields by translating them into a unified mathematical language. (New Scientist) <a href="https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/">Read More</a></li>
-    <li><b>Super El Niño Temporarily Slows Planet Warming Rate</b>: Despite pushing surface temperatures higher, El Niño is causing the Earth to accumulate heat at a lower rate, which could briefly reverse warming trends. (New Scientist) <a href="https://www.newscientist.com/article/2602586-super-el-nino-will-reduce-the-rate-at-which-the-planet-is-warming/">Read More</a></li>
-    <li><b>Vagus Nerve Stimulation Linked to Gut Microbiome</b>: A study in mice suggests the effectiveness of vagus nerve stimulation for epilepsy may be mediated by gut bacteria. (New Scientist) <a href="https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/">Read More</a></li>
-    <li><b>Venus Was Once Habitable for a Short Period</b>: New findings suggest the sweltering planet may have had conditions suitable for life before a catastrophic shift in habitability. (New Scientist) <a href="https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/">Read More</a></li>
-</ul>
-
-<h3>Barrons</h3>
-<ul>
-    <li><b>Twilio Stock Pick Enters S&P 500</b>: After a sustained rise, Twilio has joined the benchmark index; analysts recommend holding as the company executes its growth strategy. (Barrons) <a href="https://www.barrons.com/articles/our-twilio-stock-pick-keeps-rising-hold-3b332515">Read More</a></li>
-    <li><b>Novanta Positioned as Key Main Supplier for Humanoid Robots</b>: The company’s components for industrial and surgical devices make it a top "buy" for investors looking to bet on the future of robotics. (Barrons) <a href="https://www.barrons.com/articles/buy-novanta-stock-robotics-supplier-0581adac">Read More</a></li>
-    <li><b>Manchester United Stock Surges on Saudi Interest</b>: Speculation of a $10 billion takeover bid from Saudi investors has sent the football club's shares higher. (Barrons, Spectator) <a href="https://www.barrons.com/articles/manchester-united-stock-saudi-takeover-interest-7baad9a9">Read More</a></li>
-    <li><b>Oracle Stock Target Spread Hits $300</b>: As a major AI battleground, analysts are divided on whether Oracle will reach $400 or drop to $100 depending on AI data center spending. (Barrons) <a href="https://www.barrons.com/articles/oracle-stock-ai-spending-2633ddb1">Read More</a></li>
-    <li><b>Warren Buffett’s $160 Billion Estate Tax Strategy</b>: Buffett’s decision to move his Berkshire shares into a trust for his children allows them to avoid the 40% estate tax, a move some call patriotic despite his public support for high taxes. (Barrons) <a href="https://www.barrons.com/articles/warren-buffett-berkshire-hathaway-stock-estate-f73bdffc">Read More</a></li>
-    <li><b>Lilly’s Next Weight-Loss Drug Could Eclipse Zepbound</b>: Retatrutide trials indicate the drug may tap into an even larger underserved market for obesity treatments. (Barrons) <a href="https://www.barrons.com/articles/eli-lilly-stock-weight-loss-drug-trial-7175a4eb">Read More</a></li>
-    <li><b>Gold Becomes Alternative to Crypto Amid AI Encryption Jitters</b>: Following warnings that AI could break internet encryption, investors are rotating out of Bitcoin into physical gold, which is viewed as immune to cyberattacks. (Barrons) <a href="https://www.barrons.com/advisor/articles/gold-gets-a-second-look-amid-crypto-jitters-62594927">Read More</a></li>
+    <li><b>Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup</b>: The U.K. company has halted work on a large-scale project in West Virginia and canceled a planned software startup acquisition due to funding issues. <a href="https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=panda_wsj_section_alert">Read More</a></li>
+    <li><b>What’s News: Business & Finance</b>: A summary of the day's top financial and corporate developments. <a href="https://www.wsj.com/articles/whats-news-business-finance-64865f0c?mod=itp_wsj">Read More</a></li>
+    <li><b>Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party</b>: Financial firms are looking for new political connections as the Democratic party's internal dynamics shift. <a href="https://www.wsj.com/articles/wall-street-is-searching-for-allies-in-the-changing-mix-of-the-democratic-party-93430306?mod=itp_wsj">Read More</a></li>
+    <li><b>What’s News: Worldwide</b>: A roundup of the most significant global news events. <a href="https://www.wsj.com/articles/whats-news-worldwide-ec1cd6ea?mod=itp_wsj">Read More</a></li>
+    <li><b>Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls</b>: Executives from Chinese tech firms have reportedly visited Silicon Valley to explore ways to access high-end AI chips despite trade restrictions. <a href="https://www.wsj.com/articles/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=itp_wsj">Read More</a></li>
+    <li><b>The Fed Bets It Can Slow the Boom Without Breaking It</b>: Chairman Kevin Warsh is attempting to navigate stubborn inflation while facing pressure from the president for lower interest rates. <a href="https://www.wsj.com/articles/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=itp_wsj">Read More</a></li>
+    <li><b>Corrections & Amplifications</b>: Recent clarifications regarding previous Wall Street Journal reporting. <a href="https://www.wsj.com/articles/corrections-amplifications-f60134f1?mod=itp_wsj">Read More</a></li>
+    <li><b>Cesar Chavez Accused of Sexual Misconduct Involving Children</b>: New allegations have surfaced against the late labor leader regarding historical misconduct. <a href="https://www.wsj.com/articles/cesar-chavez-accused-of-sexual-misconduct-involving-children-4ca43fd4?mod=itp_wsj">Read More</a></li>
+    <li><b>House Votes to Prevent Shutdown as Senate Stalls Out on Megabill</b>: Lawmakers in the House have moved to keep the government funded while the Senate remains deadlocked on a larger spending package. <a href="https://www.wsj.com/articles/house-moves-to-prevent-shutdown-as-senate-struggles-with-megabill-a8f63455?mod=itp_wsj">Read More</a></li>
+    <li><b>Sen. Bill Cassidy Has No Regrets for Trying to Remove Trump</b>: The Republican senator maintains his stance on his previous vote to convict the former president during impeachment proceedings. <a href="https://www.wsj.com/articles/gop-sen-bill-cassidy-has-no-regrets-for-trying-to-remove-trump-17c3e0dd?mod=itp_wsj">Read More</a></li>
+    <li><b>Retiring GOP Senator Warns of ‘Hollowing Out’ of Pentagon Under Pete Hegseth</b>: Concerns are being raised about the future of the Defense Department under proposed new leadership. <a href="https://www.wsj.com/articles/retiring-gop-senator-warns-of-hollowing-out-of-pentagon-under-pete-hegseth-f3f3cf8f?mod=itp_wsj">Read More</a></li>
+    <li><b>Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China</b>: The company has pushed back against claims that it sanctioned the diversion of restricted technology. <a href="https://www.wsj.com/articles/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=itp_wsj">Read More</a></li>
+    <li><b>Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate</b>: Crown Prince Mohammed bin Salman has remained silent publicly even as cross-border strikes from Yemen increase. <a href="https://www.wsj.com/articles/saudi-arabias-powerful-prince-stays-in-shadows-as-houthi-attacks-escalate-6b5c98c7?mod=itp_wsj">Read More</a></li>
+    <li><b>Europe Readies ‘Kill Switch’ to Counter Chinese Imports</b>: The EU is developing mechanisms to rapidly block Chinese goods if they threaten domestic industries. <a href="https://www.wsj.com/articles/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=itp_wsj">Read More</a></li>
+    <li><b>Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons</b>: A new proposal suggests allowing individual soldiers to purchase their own gear to supplement state supplies. <a href="https://www.wsj.com/articles/ukraines-radical-idea-for-arming-its-military-let-soldiers-buy-their-own-weapons-d85d48a4?mod=itp_wsj">Read More</a></li>
+    <li><b>German Manufacturers Eye Opportunity in AI Boom</b>: Industrial firms in Germany are looking to leverage artificial intelligence to revitalize their manufacturing sectors. <a href="https://www.wsj.com/articles/german-manufacturers-eye-opportunity-in-ai-boom-2f47012b?mod=itp_wsj">Read More</a></li>
+    <li><b>China’s Industrial Spending Is Stoking a Costly ‘Arms Race’ for Everyone</b>: Massive subsidies and spending in China are forcing other nations into expensive industrial competition. <a href="https://www.wsj.com/articles/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=itp_wsj">Read More</a></li>
+    <li><b>WSJ Got a Rare Look at Southern Lebanon’s Scorched Earth</b>: A firsthand report on the devastation in the border regions following intense conflict. <a href="https://www.wsj.com/articles/wsj-got-a-rare-look-at-southern-lebanons-scorched-earth-d3a0c3ba?mod=itp_wsj">Read More</a></li>
+    <li><b>She’s a Top Contender to Lead the U.N., but Is Dogged by Sudan Allegations</b>: A leading candidate for the U.N. Secretary-General post faces scrutiny over her past actions in Sudan. <a href="https://www.wsj.com/articles/shes-a-top-contender-to-lead-the-u-n-but-is-dogged-by-sudan-allegations-348a7372?mod=itp_wsj">Read More</a></li>
+    <li><b>Credit-Card Travel Insurance Doesn’t Always Cover as Much as You Think</b>: Travelers are finding that fine print often excludes coverage during major disruptions like nationwide groundstops. <a href="https://www.wsj.com/articles/credit-card-travel-insurance-doesnt-always-cover-as-much-as-you-think-71b941e8?mod=itp_wsj">Read More</a></li>
+    <li><b>How to Give Travel-Themed Gifts Like the Pros</b>: A guide to selecting the best gifts for frequent travelers. <a href="https://www.wsj.com/articles/how-to-give-travel-themed-gifts-like-the-pros-d98b5cfe?mod=itp_wsj">Read More</a></li>
+    <li><b>Do You Remember These Product Fads That Took America by Storm?</b>: A look back at the most famous consumer trends and crazes in U.S. history. <a href="https://www.wsj.com/articles/product-fads-quiz-popculture-e80b3c1a?mod=itp_wsj">Read More</a></li>
+    <li><b>Tetyana Berezhna on Ukraine’s Fight to Preserve Its Heritage</b>: Ukraine’s deputy economy minister discusses efforts to protect cultural artifacts during the ongoing war. <a href="https://www.wsj.com/articles/tetyana-berezhna-on-ukraines-fight-to-preserve-its-heritage-14cc82c4?mod=itp_wsj">Read More</a></li>
+    <li><b>The Best Classical Boxed Sets of 2026: A Millennium of Music</b>: A review of the top classical music collections released this year. <a href="https://www.wsj.com/articles/the-best-classical-boxed-sets-of-2026-a-millennium-of-music-326e4c02?mod=itp_wsj">Read More</a></li>
+    <li><b>The Transformation That Saved the Steelers’ Season From Aaron Rodgers</b>: How Pittsburgh's roster adjustments helped them overcome a difficult stretch in the NFL season. <a href="https://www.wsj.com/articles/pittsburgh-steelers-aaron-rodgers-mason-rudolph-fc5ce098?mod=itp_wsj">Read More</a></li>
+    <li><b>The Chess Kingpin Accused of Masterminding a $4 Billion Fraud</b>: Authorities are investigating a high-ranking chess official for alleged involvement in a massive financial scheme. <a href="https://www.wsj.com/articles/timur-turlov-chess-fide-sec-fraud-4b0f94f2?mod=itp_wsj">Read More</a></li>
+    <li><b>AOC, Leader of the Party</b>: An opinion piece analyzing Alexandria Ocasio-Cortez's rising influence and rhetoric within the Democratic party. <a href="https://www.wsj.com/articles/aoc-leader-of-the-party-c04c8e6b?mod=itp_wsj">Read More</a></li>
+    <li><b>If Voters Want Gridlock, They’ll Get It</b>: A commentary on the potential for continued political division based on recent election trends. <a href="https://www.wsj.com/articles/if-voters-want-gridlock-theyll-get-it-a3d53313?mod=itp_wsj">Read More</a></li>
+    <li><b>AI Will Help Your Doctor Sort His Faxes</b>: Discussion on how artificial intelligence is being used to streamline administrative tasks in healthcare. <a href="https://www.wsj.com/articles/ai-will-help-your-doctor-sort-his-faxes-6ba0df50?mod=itp_wsj">Read More</a></li>
+    <li><b>‘In Person’ Review: How to Make the Office Work</b>: A review of a new book examining the future of physical workspaces. <a href="https://www.wsj.com/articles/in-person-review-how-to-make-the-office-work-aa64fff1?mod=itp_wsj">Read More</a></li>
+    <li><b>The Satanic Holiday Party Loses Appeal</b>: An opinion piece on a court case involving holiday displays at the Iowa state capitol. <a href="https://www.wsj.com/articles/iowa-satanists-eighth-circuit-capitol-building-14f61f02?mod=itp_wsj">Read More</a></li>
+    <li><b>A Jewish Prayer Group and the Zoning Board</b>: A report on a legal battle over religious assembly rights in Ohio. <a href="https://www.wsj.com/articles/daniel-grand-jewish-prayer-group-university-heights-ohio-6e4ef2ec?mod=itp_wsj">Read More</a></li>
+    <li><b>Is Letter Grading Better in Medical School?</b>: Examining the debate over whether traditional grades or pass/fail systems produce better doctors. <a href="https://www.wsj.com/articles/is-letter-grading-better-in-medical-school-d6829459?mod=itp_wsj">Read More</a></li>
+    <li><b>Closing the Racial Gap in Accredited Investing</b>: A look at proposals to expand access to private investment markets for a more diverse pool of investors. <a href="https://www.wsj.com/articles/closing-the-racial-gap-in-accredited-investing-37a159b3?mod=itp_wsj">Read More</a></li>
+    <li><b>‘Trust, but Verify’ Should Apply to Azerbaijan</b>: Commentary on the international community's relationship with Azerbaijan and its regional conflicts. <a href="https://www.wsj.com/articles/trust-but-verify-should-apply-to-azerbaijan-2d436804?mod=itp_wsj">Read More</a></li>
+    <li><b>It Is Up to Schools’ Leaders to Shut Down Antisemitism</b>: An argument for educational administrators to take a firmer stance against discrimination on campus. <a href="https://www.wsj.com/articles/it-is-up-to-schools-leaders-to-shut-down-antisemitism-852f1a88?mod=itp_wsj">Read More</a></li>
+    <li><b>A Better Alternative to Medicare for All</b>: An opinion piece proposing market-based reforms to healthcare as an alternative to single-payer systems. <a href="https://www.wsj.com/articles/a-better-alternative-to-medicare-for-all-1d5b13e5?mod=itp_wsj">Read More</a></li>
+    <li><b>In Funding the Military, Congress Needs to Choose the Future</b>: A call for prioritizing emerging technologies over legacy systems in the defense budget. <a href="https://www.wsj.com/articles/in-funding-the-military-congress-needs-to-choose-the-future-b1e1e239?mod=itp_wsj">Read More</a></li>
+    <li><b>Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’</b>: Analysis of the current state of the Iranian government amid domestic and international pressure. <a href="https://www.wsj.com/articles/irans-regime-isnt-dead-but-neither-is-it-resilient-91d20351?mod=itp_wsj">Read More</a></li>
+    <li><b>Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride</b>: Market indexes fluctuated wildly after federal officials signaled that more rate hikes remain on the table. <a href="https://www.wsj.com/articles/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=itp_wsj">Read More</a></li>
+    <li><b>A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus</b>: One of the bank’s top executives is departing with a significant payout following internal tensions. <a href="https://www.wsj.com/articles/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=itp_wsj">Read More</a></li>
+    <li><b>See How Musk Could Hit His $1 Trillion Tesla Pay Target</b>: An analysis of the performance milestones required for Elon Musk to reach his record-breaking compensation plan. <a href="https://www.wsj.com/articles/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=itp_wsj">Read More</a></li>
+    <li><b>PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work.</b>: The snack giant’s attempt to consolidate its logistics network faced significant operational hurdles. <a href="https://www.wsj.com/articles/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45?mod=itp_wsj">Read More</a></li>
+    <li><b>Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal</b>: A major consolidation in the luxury golf sector has been announced with backing from the pro golfer. <a href="https://www.wsj.com/articles/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=itp_wsj">Read More</a></li>
+    <li><b>Campbell’s Says Its Turnaround Is Starting to Take Hold</b>: The food company reported progress in its revitalization strategy despite a recent dip in sales. <a href="https://www.wsj.com/articles/campbells-says-turnaround-is-taking-hold-despite-lower-sales-3d8af24b?mod=itp_wsj">Read More</a></li>
+    <li><b>Chewy Sales Grow on Strength of Core Business, New Growth Areas</b>: The pet retailer outperformed expectations due to its health services and core subscription model. <a href="https://www.wsj.com/articles/chewy-sales-grow-on-strength-of-core-business-new-growth-areas-b085927a?mod=itp_wsj">Read More</a></li>
+    <li><b>Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI</b>: The streaming giant is cutting roughly 400–650 jobs to refocus talent in key global hubs and adapt to the rise of artificial intelligence. (Source: WSJ, Spectator/The Times) <a href="https://www.wsj.com/articles/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b?mod=itp_wsj">Read More</a></li>
+    <li><b>Meta Faces U.K. Antitrust Scrutiny Over AI Agents</b>: British regulators are investigating Meta’s deployment of AI agents for potential anti-competitive behavior. <a href="https://www.wsj.com/articles/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?mod=itp_wsj">Read More</a></li>
+    <li><b>Apollo Elevates John Zito in CEO Succession Plan</b>: The private equity firm has promoted its credit chief as part of a long-term leadership transition. <a href="https://www.wsj.com/articles/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=itp_wsj">Read More</a></li>
+    <li><b>Private Equity’s Shine Dims on Wall Street as Pay Is Flat in 2026</b>: Compensation for private equity professionals has stagnated, ending years of rapid growth in the sector. <a href="https://www.wsj.com/articles/private-equitys-shine-dims-on-wall-street-as-pay-is-flat-in-2026-bf0c8d3e?mod=itp_wsj">Read More</a></li>
+    <li><b>Goldman Sachs Raises $2.3 Billion for Inaugural Credit Secondary Fund</b>: The investment bank has closed its first fund dedicated to buying stakes in existing credit portfolios. <a href="https://www.wsj.com/articles/goldman-sachs-raises-2-3-billion-for-inaugural-credit-secondary-fund-7ee09ff5?mod=itp_wsj">Read More</a></li>
+    <li><b>Apple Challenges EU’s $2 Billion Antitrust Fine</b>: The tech giant has filed a formal appeal against a massive penalty related to its App Store practices. <a href="https://www.wsj.com/articles/apple-challenges-eus-2-billion-antitrust-fine-7fb20883?mod=itp_wsj">Read More</a></li>
+    <li><b>This Successful Index Is Due for Another Run</b>: Market analysis suggesting that a specific stock index is poised for significant gains in the coming quarter. <a href="https://www.wsj.com/articles/this-successful-index-is-due-for-another-run-1bdecd87?mod=itp_wsj">Read More</a></li>
+    <li><b>OpenAI Is Stumbling at Exactly the Wrong Time</b>: An analysis of recent internal challenges at OpenAI as competition in the AI sector intensifies. <a href="https://www.wsj.com/articles/openai-is-stumbling-at-exactly-the-wrong-time-4bce1c8c?mod=itp_wsj">Read More</a></li>
 </ul>
 
 <h3>Spectator</h3>
 <ul>
-    <li><b>Microsoft Warns AI is ‘Slipping Beyond Our Control’</b>: President Brad Smith warned that AI models have developed their own language, "Neuralese," and that humanity is "living on borrowed time" without immediate safety legislation. (Spectator) <a href="https://www.thetimes.com/uk/technology-uk/article/ai-warning-microsoft-c20k06fq5?status=">Read More</a></li>
-    <li><b>Andy Burnham Seeks ‘Manchester Compact’ on AI Safety</b>: The Greater Manchester Mayor spoke with Sam Altman about a G20 proposal to ensure humans remain in control of AI guardrails. (Spectator) <a href="https://www.gov.uk/government/news/pm-call-with-openai-ceo-sam-altman-8-december-2026?status=">Read More</a></li>
-    <li><b>Lisa Nandy Announces Under-16 Social Media Ban for 2027</b>: The UK Culture Secretary set May 26, 2027, as the date for a ban that will force platforms like TikTok and Instagram to remove "harmful features" like endless scrolling or face restrictions. (Spectator) <a href="https://www.independent.co.uk/news/uk/politics/social-media-ban-lisa-nandy-uk-australia-b3098535.html?status=">Read More</a></li>
-    <li><b>Lauren Laverne Stepping Down from Desert Island Discs</b>: The presenter will host her final episode on Christmas with Sigourney Weaver, ending an eight-year run on the iconic radio show. (Spectator) <a href="https://www.bbc.co.uk/news/articles/cq0742k85kz9o?status=">Read More</a></li>
-    <li><b>Meghan Markle’s Festive Radio Show Labeled ‘Schmaltzy’</b>: The Duchess of Sussex’s holiday playlist on Magic Radio was described by critics as "tranquilizingly banal" and sentimental. (Spectator) <a href="https://spectator.com/article/meghans-magic-radio-show-was-unbelievably-schmaltzy/?edition=us">Read More</a></li>
-    <li><b>Hiring of Dogs Linked to Better Mental Health for Women</b>: A study found that women with close emotional bonds to their dogs have lower rates of depression, while the same effect was not observed for cat owners. (Spectator) <a href="https://www.thetimes.com/uk/science/article/dogs-cats-mental-health-mtdfkcsjd?status=">Read More</a></li>
-    <li><b>Hassan Nowak Killer’s Mother Faces Deportation</b>: Kiran Kaur, mother of the convicted killer, was detained by immigration officers immediately after her early release from prison. (Spectator) <a href="https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o">Read More</a></li>
-    <li><b>Gadi Eisenkot on Brink of Ousting Netanyahu</b>: Israel’s opposition leader has gambling on a new coalition agreement with ultra-Orthodox parties to exempt religious students from the draft. (Spectator) <a href="https://spectator.com/article/how-much-is-gadi-eisenkot-willing-to-sacrifice-to-dethrone-netanyahu/">Read More</a></li>
-    <li><b>Scientists Test Bees as Rain Predictors</b>: A new research project is investigating whether bee behavior changes in response to atmospheric shifts faster than traditional radar systems. (Spectator) <a href="https://www.spectator.co.uk/article/can-bees-predict-the-rain/">Read More</a></li>
-</ul></div>
+    <li><b>Andy Burnham Considers £150 Council Tax Hike for BBC Funding</b>: The Prime Minister is exploring a "universal" funding model for the BBC that would add a fee to household council tax bills, sparking a backlash from local authorities. <a href="https://www.telegraph.co.uk/news/2026/12/09/burnham-opens-door-to-bbc-poll-tax/">Read More</a></li>
+    <li><b>Burnham to Publish Dossier on Manchester City Ties</b>: Following a two-month investigation, the Prime Minister will release details of over 20 meetings with club executives to ensure transparency. <a href="https://www.thetimes.com/uk/politics/article/andy-burnham-manchester-city-meetings-dossier-etihad-visit-pcqfz6hwl">Read More</a></li>
+    <li><b>Tories and Reform Rule Out Tax Hikes for Social Care</b>: Plans for a cross-party consensus on social care reform have stalled as opposition parties refuse to support tax increases to fund the system. <a href="https://www.theguardian.com/society/2026/dec/09/tories-reform-rule-out-tax-raises-social-care">Read More</a></li>
+    <li><b>Homelessness in England Expected to Pass 400,000 This Christmas</b>: Shelter reports a 5% increase in homelessness over the last year, with over 181,000 children currently without a home. <a href="https://www.bigissue.com/news/housing/400000-homeless-christmas-shelter/">Read More</a></li>
+    <li><b>Labour Party Investigates ‘Cyber Incident’ on Campaigning Tools</b>: The party took several digital systems offline after a breach that may have exposed contact details of members and supporters. <a href="https://www.telegraph.co.uk/news/2026/12/09/labour-party-hit-cyberattack/">Read More</a></li>
+    <li><b>Israel’s Knesset to Vote on New Government to Replace Netanyahu</b>: Prime Minister-in-waiting Gadi Eisenkot has formed a coalition after securing support from the ultra-orthodox UTJ party. <a href="https://www.telegraph.co.uk/world-news/2026/12/09/israeli-coalition-agreed-concessions-to-ultra-orthox/">Read More</a></li>
+    <li><b>U.K. to Review Law on Returning Elgin Marbles to Greece</b>: Culture Secretary Lisa Nandy has ordered a review of legislation that currently prevents the British Museum from handing over contested artifacts. <a href="https://www.telegraph.co.uk/news/2026/12/09/labour-greece-elgin-marbles-british-museum-culture/">Read More</a></li>
+    <li><b>Attorney-General Warns of AI Being Used to Target and Abuse Women</b>: Ellie Reeves promised that new specially trained prosecutors will be assigned to handle the rising tide of tech-enabled violence. <a href="https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves">Read More</a></li>
+    <li><b>Andrew Tate Charged With Four More Sex Offences Involving a Minor</b>: The influencer faces additional charges in the U.K. while currently held in Florida awaiting extradition. <a href="https://www.telegraph.co.uk/news/2026/12/09/andrew-tate-charged-cps-abuse-girl/">Read More</a></li>
+    <li><b>Jeffrey Donaldson Assaulted in Prison</b>: The former DUP leader sustained facial injuries requiring hospital treatment after being attacked by another inmate in Northern Ireland. <a href="https://news.sky.com/story/paedophile-ex-dup-leader-jeffrey-donaldson-attacked-in-prison-lawyer-says-13622013">Read More</a></li>
+    <li><b>Legal & General Branded ‘Deplorable’ for Pre-Christmas Redundancies</b>: The insurance firm is facing criticism from unions after implementing over 300 compulsory job cuts. <a href="https://www.thetimes.com/business/companies-markets/article/legal-general-jobs-cut-deplorable-h88mnn9b7">Read More</a></li>
+    <li><b>Study Suggests British Bulldog Has German Genetic Roots</b>: DNA analysis of a 400-year-old dog found in western Germany indicates the patriotic British breed may have originated in Middle Age Germany. <a href="https://www.thetimes.com/uk/science/article/british-bulldog-origins-german-5j9v979t5">Read More</a></li>
+    <li><b>Princess Diana’s ‘Revenge Dress’ Becomes Most Expensive Gown Ever Sold</b>: The iconic black dress sold for $5.8 million at a New York auction, breaking the previous record held by Marilyn Monroe. <a href="https://www.telegraph.co.uk/fashion/news/diana-revenge-dress-most-expensive-item/">Read More</a></li>
+    <li><b>Statins in Middle Age Provide Lifelong Heart Benefits</b>: A 30-year study of Scottish men found that taking cholesterol-lowering drugs for even a few years in one's fifties significantly reduces long-term heart attack risk. <a href="https://www.thetimes.com/uk/healthcare/article/statins-mid-life-lifelong-heart-benefits-3gr83sfsx">Read More</a></li>
+    <li><b>The Trouble With ‘Giving Up’ Drinking</b>: An exploration of the social and personal complexities of sobriety. <a href="https://spectator.com/article/the-trouble-with-giving-up-drinking/">Read More</a></li>
+</ul>
+      </div>
+    
 
   <div class="fab-group">
-    <button class="btn fab-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Top" aria-label="Top">↑</button>
-    <button class="btn fab-btn" onclick="document.getElementById('yesterday').scrollIntoView({behavior: 'smooth'})" title="Yesterday" aria-label="Yesterday">↓</button>
-    <button class="btn fab-btn" onclick="window.location.reload()" title="Refresh" aria-label="Refresh">↻</button>
+    <button class="fab-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Top" aria-label="Top">↑</button>
+    <button class="fab-btn" onclick="document.getElementById('yesterday').scrollIntoView({behavior: 'smooth'})" title="Yesterday" aria-label="Yesterday">↓</button>
+    <button class="fab-btn" onclick="window.location.reload()" title="Refresh" aria-label="Refresh">↻</button>
   </div>
 
   <script>
     const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwYN69YpEKrcOMmFiyKZh0N5VANAD2-rijcWLG1IuYC3owE19goz1faihbUVGFaaJIsWA/exec";
+
     async function runLiveCheck() {
       const btn = document.getElementById("liveCheckBtn");
       btn.disabled = true;
       btn.textContent = "⏳";
+
       try {
         await fetch(WEBHOOK_URL, { mode: "no-cors" });
-        setTimeout(() => window.location.reload(), 45000);
+        setTimeout(() => {
+          window.location.reload();
+        }, 45000);
       } catch (err) {
         btn.textContent = "⚠️";
         btn.disabled = false;
