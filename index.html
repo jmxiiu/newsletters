@@ -9,12 +9,10 @@
     .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
     .day-heading { font-size: 1.25rem; font-weight: 700; color: #f5f0e8; margin: 28px 0 14px; display: flex; align-items: baseline; gap: 10px; }
     .top-bar .day-heading { margin: 0; }
-    .day-sub { font-size: 0.9rem; font-weight: 400; color: #a39e96; }
     .batch { background: #0a0a0a; border: 1px solid #1f1f1f; border-radius: 10px; padding: 20px 24px; margin-bottom: 18px; }
     .timestamp { font-size: 0.8rem; font-weight: 600; color: #d4a574; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
     .empty { color: #a39e96; font-style: italic; background: #0a0a0a; border: 1px dashed #2a2a2a; border-radius: 10px; padding: 16px 20px; }
-    h3 { margin-top: 16px; margin-bottom: 8px; color: #f5f0e8; border-bottom: 1px solid #2a2a2a; padding-bottom: 4px; font-size: 1.05rem; }
-    ul { padding-left: 20px; margin-top: 6px; }
+    ul { padding-left: 20px; margin-top: 6px; margin-bottom: 6px; }
     li { margin-bottom: 8px; }
     a { color: #d4a574; text-decoration: none; }
     a:hover { text-decoration: underline; }
@@ -35,6 +33,37 @@
     <button id="liveCheckBtn" class="live-top-btn" onclick="runLiveCheck()" title="Live Check" aria-label="Live Check">⚡</button>
   </div>
   
+      <div class="batch">
+        <div class="timestamp">11:32 AM • 1 newsletter</div>
+        <ul>
+  <li><a href="https://www.wsj.com/arts-culture/books/six-math-essentials-review-why-math-matters-75623318">‘Six Math Essentials’ Review: Why Math Matters</a></li>
+</ul>
+      </div>
+    
+      <div class="batch">
+        <div class="timestamp">11:28 AM • 13 newsletters</div>
+        <ul>
+  <li><a href="https://www.wsj.com/opinion/the-montana-plan-cant-undo-citizens-united-1a3cef50">The ‘Montana Plan’ Can’t Undo Citizens United</a></li>
+  <li><a href="https://www.wsj.com/arts-culture/books/machines-review-amping-up-electronic-music-6db7be55">‘Machines’ Review: Amping Up Electronic Music</a></li>
+  <li><a href="https://www.wsj.com/opinion/the-economics-of-moral-outrage-38255141">The Economics of Moral Outrage</a></li>
+  <li><a href="https://www.wsj.com/arts-culture/books/the-10-best-books-of-2026-e82459b7">Our Top 10 Books of the Year</a></li>
+  <li><a href="https://www.wsj.com/arts-culture/books/readers-clash-over-the-use-of-ai-in-literature-44faffa0">Readers Clash Over the Use of AI in Literature</a></li>
+  <li><a href="https://www.wsj.com/arts-culture/film/the-general-buster-keaton-spectacular-silent-comedy-0aa5dc0a">‘The General’: Buster Keaton’s Spectacular Silent Comedy</a></li>
+  <li><a href="https://www.wsj.com/health/wellness/men-want-eight-pack-abs-but-are-they-even-attainable-50eb43d7">Men Want Eight-Pack Abs. But Are They Even Attainable?</a></li>
+  <li><a href="https://www.wsj.com/health/wellness/the-role-your-brain-plays-in-chronic-back-pain-647f7ada">The Role Your Brain Plays in Chronic Back Pain</a></li>
+  <li><a href="https://www.ft.com/content/8abadcd7-a204-4f9f-8559-39058dd98bfb">Parkinson’s and Me</a></li>
+  <li><a href="https://www.nytimes.com/2026/12/09/well/wellness-spa-clinic-death-risks.html">Human Error, Contaminated Treatments: The Dangers of Wellness Clinics</a></li>
+  <li><a href="https://www.theatlantic.com/health/2026/12/no-age-face-plastic-surgery/689692/">The End of Looking Old</a></li>
+  <li><a href="https://news.sky.com/story/uk-economy-flatlines-with-no-growth-recorded-in-october-13622592">UK economy has stalled, with zero growth recorded in October</a></li>
+  <li><a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o">Benjamin Netanyahu has called on his supporters to ‘save’ Israel</a></li>
+  <li><a href="https://www.bbc.co.uk/news/articles/cm782y0v445do">Four people, including Brigadier General Serhiy Sirchenko, a Ukrainian war hero, have been killed in a car bomb in the centre of Kyiv</a></li>
+  <li><a href="https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan">Punch, the one-year-old Japanese macaque who became an internet sensation, has died</a></li>
+  <li><a href="https://spectator.com/article/three-bets-for-cheltenham-and-doncaster-this-weekend">Three bets for Cheltenham and Doncaster this weekend</a></li>
+  <li><a href="https://spectator.com/article/left-wing-learning-begins-in-primary-school">Left-wing learning begins in primary school</a></li>
+  <li><a href="https://spectator.com/article/dianas-revenge-dress-is-her-last-laugh">Diana’s revenge dress auction has been her last laugh</a></li>
+</ul>
+      </div>
+    
       <div class="batch">
         <div class="timestamp">9:42 AM • 38 newsletters</div>
         <h3>WSJ - Artificial Intelligence News</h3>
@@ -647,7 +676,7 @@
   </div>
 
   <script>
-    const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwYN69YpEKrcOMmFiyKZh0N5VANAD2-rijcWLG1IuYC3owE19goz1faihbUVGFaaJIsWA/exec";
+    const WEBHOOK_URL = "[https://script.google.com/macros/s/AKfycbwYN69YpEKrcOMmFiyKZh0N5VANAD2-rijcWLG1IuYC3owE19goz1faihbUVGFaaJIsWA/exec](https://script.google.com/macros/s/AKfycbwYN69YpEKrcOMmFiyKZh0N5VANAD2-rijcWLG1IuYC3owE19goz1faihbUVGFaaJIsWA/exec)";
 
     async function runLiveCheck() {
       const btn = document.getElementById("liveCheckBtn");
